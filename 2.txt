@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std ;
+int main () {
+    int N ;
+    cout << "Enter N: " ;
+    cin >> N ;
+
+    int EvenCnt = 0;
+    int OddCnt = 0 ;
+    string chk = "Odd" ;
+    for (int i = 1 ; i <= N ; i++) {
+        if (i % 2 == 0) {
+            chk = "Even"  ;
+            EvenCnt++ ;
+        }
+        else {
+            chk = "Odd" ;
+            OddCnt++ ;
+        }
+        cout << i << " - " << chk << "\n" ;
+    }
+    cout << "\n" ;
+    cout << "Even Count: " << EvenCnt << "\n" ;
+    cout << "Odd Count: " << OddCnt << "\n" ;
+    return 0 ;
+}
